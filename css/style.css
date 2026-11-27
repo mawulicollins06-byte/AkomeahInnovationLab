@@ -940,3 +940,125 @@ a {
   flex-shrink: 0;
   filter: drop-shadow(0 0 8px rgba(0, 207, 255, 0.3));
 }
+
+/* PROFESSIONAL DESIGN FINISHING */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+.section,
+.page-hero {
+  position: relative;
+}
+
+.department-card,
+.department-detail,
+.service-card,
+.about-card,
+.project-feature,
+.contact-info,
+.contact-form-area {
+  transition: border-color .25s ease, transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.department-card:hover,
+.department-detail:hover,
+.service-card:hover,
+.about-card:hover {
+  border-color: rgba(37, 217, 242, .55);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .2);
+}
+
+.department-detail,
+.service-card {
+  border-radius: 16px;
+}
+
+.department-detail p,
+.service-card p,
+.about-card p {
+  line-height: 1.8;
+}
+
+.project-feature {
+  box-shadow: 0 15px 45px rgba(0, 0, 0, .16);
+}
+
+.project-feature:hover {
+  border-color: rgba(37, 217, 242, .4);
+}
+
+.contact-form-area input,
+.contact-form-area textarea {
+  box-sizing: border-box;
+  transition: border-color .2s ease, background .2s ease;
+}
+
+.contact-form-area input:focus,
+.contact-form-area textarea:focus {
+  border-color: var(--cyan);
+  background: #0a1929;
+}
+
+@media (max-width: 760px) {
+  .page-hero {
+    padding: 75px 6%;
+  }
+
+  .page-hero h1 {
+    font-size: clamp(36px, 9vw, 48px);
+  }
+
+  .department-detail,
+  .service-card {
+    padding: 24px;
+  }
+
+  .contact-layout {
+    gap: 18px;
+  }
+
+  .footer {
+    padding: 30px 6%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
