@@ -62,7 +62,10 @@
         <h2>Send an Enquiry</h2>
         <p>Complete the form to prepare a message for the lab.</p>
 
-        <form id="contactForm">
+        <form action="https://formsubmit.co/akomeahinnovationlab@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New Enquiry - AKOMEAH INNOVATION LAB">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none">
           <label for="contactName">Your Name</label>
           <input type="text" id="contactName" name="name" placeholder="Enter your name" required>
 
@@ -75,9 +78,9 @@
           <label for="contactMessage">Message</label>
           <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
 
-          <button type="submit" class="btn btn-primary">Prepare Message</button>
+          <button type="submit" class="btn btn-primary">Send Enquiry</button>
           <p id="formNotice" class="form-notice" aria-live="polite">
-            This form will prepare an email. It does not send or store your message.
+            Your enquiry will be sent securely to AKOMEAH INNOVATION LAB.
           </p>
         </form>
       </div>
